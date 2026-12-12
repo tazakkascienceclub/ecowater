@@ -1,0 +1,17 @@
+/* Testimoni pengunjung (Supabase) */
+.ts-grid{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;align-items:start;margin-top:26px}
+@media(max-width:860px){.ts-grid{grid-template-columns:minmax(0,1fr)}}
+.ts-form label{display:grid;gap:6px;margin-bottom:14px;font-size:.9rem;font-weight:600}
+.ts-form input,.ts-form textarea{background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;width:100%}
+.ts-form textarea{resize:vertical;min-height:120px}
+.ts-form input:focus,.ts-form textarea:focus{outline:2px solid var(--pri);outline-offset:1px}
+.ts-form .small{font-size:.82rem}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+.tout{min-height:1.4em;margin:10px 0;font-size:.88rem}
+.tout.good{color:var(--ok)}.tout.bad{color:var(--acc)}
+.ts-list{display:grid;gap:16px}
+.ts-card .ts-h{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.ts-card .ts-h small{display:block;color:var(--mut);font-size:.8rem}
+.ts-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--pri);color:#04152b;font:700 1.05rem var(--fl);flex:none}
+.ts-card blockquote{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.tmut{color:var(--mut)}

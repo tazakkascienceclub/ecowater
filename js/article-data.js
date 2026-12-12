@@ -1,0 +1,51 @@
+window.ART={
+tabs:[['abs','tab_abs'],['c1','tab_c1'],['c2','tab_c2'],['c3','tab_c3'],['c4','tab_c4'],['c5','tab_c5'],['ref','tab_ref'],['pdf','tab_pdf']],
+authors:['Muhammad Iqbal Al Baihaqi','Muhamad Zuhril Anam','Tafaul Marwa','Muhammad Faizul Akbar','Ahmad Afuza Attaqi','Fayyad Muhammad Azka'],
+pages:17,
+eq:{
+ e1:['<i>h</i> = <i>H</i><sub>ref</sub> − <i>d</i>,&nbsp;&nbsp;&nbsp;<i>V</i> = <i>A</i><sub>eff</sub> (<i>h</i> − <i>h</i><sub>out</sub>)','1'],
+ e2:['<i>V</i><sub>out</sub> = <i>K n</i>,&nbsp;&nbsp;&nbsp;<i>Q</i><sub>out</sub> = <i>K n</i> / Δ<i>t</i>','2'],
+ e3:['<i>Q</i><sub>in</sub> = <i>Q</i><sub>out</sub> + <i>A</i><sub>eff</sub> (<i>h</i><sub><i>t</i></sub> − <i>h</i><sub><i>t</i>−Δ<i>t</i></sub>) / Δ<i>t</i>','3'],
+ e4:['<i>A</i><sub><i>b</i></sub> = (<i>V</i> − <i>V</i><sub>res</sub>) + <i>Q̄</i><sub>in</sub> <i>T</i><sub><i>b</i></sub>','4'],
+ e5:['<i>T</i><sub>e</sub> = (<i>V</i> − <i>V</i><sub>res</sub>) / (<i>Q</i><sub>out</sub> − <i>Q</i><sub>in</sub>)','5']},
+tables:{
+ t1:{h:['th_comp','th_spec','th_func'],r:[['JSN-SR04T','@t1_s1','@t1_f1'],['@sys3','T3 Sandwich DN100, ±2%, OC pulse, 1 L/pulse','@t1_f2'],['ESP32-C3','@t1_s3','@t1_f3'],['E220-400T22D','@t1_s4','@t1_f4'],['@sys6','6 Wp, 5 V','@t1_f5'],['TP4056 + 2×18650','5,000 mAh, 3.7 V','@t1_f6'],['MT3608','@t1_s7','@t1_f7'],['@t1_gw','@t1_s8','@t1_f8']]},
+ t2:{h:['th_block','th_time','th_act'],r:[['B1','03:30–07:00','@t2_a1'],['B2','07:00–11:30','@t2_a2'],['B3','11:30–15:00','@t2_a3'],['B4','15:00–17:30','@t2_a4'],['B5','17:30–19:30','@t2_a5'],['B6','19:30–21:30','@t2_a6'],['B7','21:30–03:30','@t2_a7']]},
+ t3:{h:['th_status','th_cond','th_action'],r:[['NORMAL','@t3_c1','@t3_a1'],['WARNING','@t3_c2','@t3_a2'],['CRITICAL','@t3_c3','@t3_a3'],['SUSPECTED LEAK','@t3_c4','@t3_a4'],['NODE FAULT','@t3_c5','@t3_a5']]},
+ t4:{h:['th_cond','th_current','th_dur','th_charge'],r:[['@t4_a','#200','#0.16','#32.0'],['@t4_b','#14','#23.84','#333.8'],['@t4_c','–','#24','#365.8 (≈1.83 Wh)']],num:1},
+ t5:{h:['th_no','th_man','th_sen','th_diff','th_err'],r:[['#1','#50.0','#50.8','#0.8','#1.60'],['#2','#100.0','#98.7','#1.3','#1.30'],['#3','#150.0','#151.2','#1.2','#0.80'],['#4','#200.0','#202.1','#2.1','#1.05'],['#5','#250.0','#248.5','#1.5','#0.60'],['MAPE','','','','#1.07']],num:1},
+ t6:{h:['th_flowc','th_flow','Vref (L)','Vmeter (L)','th_err'],r:[['@fl_low','#50','#1,000','#972','#−2.8'],['@fl_med','#200','#1,000','#988','#−1.2'],['@fl_high','#500','#1,000','#1,010','#+1.0']],num:1},
+ t7:{h:['th_block','th_time','th_mean','th_sd','th_share','P95 (m³)'],r:[['B1','03:30–07:00','#47.7','#1.0','#43.8','#49.2'],['B2','07:00–11:30','#16.3','#0.6','#15.0','#17.3'],['B3','11:30–15:00','#10.9','#0.4','#10.0','#11.5'],['B4','15:00–17:30','#18.9','#0.7','#17.4','#19.8'],['B5','17:30–19:30','#4.7','#0.3','#4.3','#5.1'],['B6','19:30–21:30','#3.5','#0.2','#3.2','#3.9'],['B7','21:30–03:30','#6.9','#0.4','#6.3','#7.7'],['@t7_daily','','#108.9','#1.5','#100','#111.2']],num:1}
+},
+figs:{f1:'assets/img/fig1.jpg',f2:'assets/img/fig2.jpg',f3:'assets/img/fig3.jpg'},
+body:{
+ abs:[['h','abs_t'],['p','abs_p'],['kw']],
+ c1:[['h','c1_t','c1_n'],['p','c1_1'],['p','c1_2'],['p','c1_3'],['p','c1_4']],
+ c2:[['h','c2_t','c2_n'],['h2','s21_t','I'],['p','s21_p'],['h2','s22_t','II'],['p','s22_p'],['h2','s23_t','III'],['p','s23_p'],['h2','s24_t','IV'],['p','s24_p']],
+ c3:[['h','c3_t','c3_n'],['h2','s31_t','I'],['p','s31_p'],['h2','s32_t','II'],['p','s32_p'],['tb','t1'],['fig','f1'],['h2','s33_t','III'],['p','s33_p1'],['eq','e1'],['p','s33_p2'],['h2','s34_t','IV'],['p','s34_p1'],['eq','e2'],['p','s34_p2'],['h2','s35_t','V'],['p','s35_p1'],['eq','e3'],['p','s35_p2'],['h2','s36_t','VI'],['p','s36_p'],['tb','t2'],['h2','s37_t','VII'],['p','s37_p1'],['eq','e4'],['p','s37_p2'],['eq','e5'],['p','s37_p3'],['tb','t3'],['fig','f2'],['h2','s38_t','VIII'],['p','s38_p']],
+ c4:[['h','c4_t','c4_n'],['h2','s41_t','I'],['p','s41_p1'],['p','s41_p2'],['p','s41_p3'],['tb','t4'],['h2','s42_t','II'],['p','s42_p'],['tb','t5'],['tb','t6'],['h2','s43_t','III'],['p','s43_p'],['h2','s44_t','IV'],['p','s44_p'],['h2','s45_t','V'],['p','s45_p1'],['tb','t7'],['fig','f3'],['p','s45_p2'],['h2','s46_t','VI'],['p','s46_p']],
+ c5:[['h','c5_t','c5_n'],['p','c5_1'],['p','c5_2']],
+ ref:[['h','ref_t'],['refs']]
+},
+refs:[
+['[1] Kabi, J. N., Maina, C. W., Mharakurwa, E. T., and Mathenge, S. W., Low-cost, LoRa-based river water level data acquisition system, HardwareX, 14 (2023) e00414.','10.1016/j.ohx.2023.e00414'],
+['[2] Ramdansyah, N., Utami, S., and Ariwibowo, M. R., Design of LoRa-Based River and Reservoir Water Level Monitoring System Using Firebase at PDAM Bangodua Indramayu Branch, Asian Journal of Engineering, Social and Health, 4(9) (2025) 1575–1585.','10.46799/ajesh.v4i9.656'],
+['[3] Winarno, A., Rochman, S., and Nanda, B., Design of an Internet of Things (IoT) Based Main Reservoir Water Level Measuring Device at Siti Hajar Hospital Sidoarjo, BEST: Journal of Applied Electrical, Science and Technology, 8(1) (2026) 55–60.','10.36456/zckxkc65'],
+['[4] Haxhibeqiri, J., De Poorter, E., Moerman, I., and Hoebeke, J., A Survey of LoRaWAN for IoT: From Technology to Application, Sensors, 18(11) (2018) 3995.','10.3390/s18113995'],
+['[5] Susandi, D., Nurudiana, N., Wahyuni, T., Sujadi, H., et al., Pemanfaatan Teknologi IoT untuk Pengelolaan Air Secara Efektif di Desa Kepuh, BERNAS: Jurnal Pengabdian Kepada Masyarakat, 6(4) (2025) 3442–3452.','10.31949/jb.v6i4.13958'],
+['[6] Slaný, V., Lučanský, A., Koudelka, P., Mareček, J., Krčálová, E., and Martínek, R., An Integrated IoT Architecture for Smart Metering Using Next Generation Sensor for Water Management Based on LoRaWAN Technology: A Pilot Study, Sensors, 20(17) (2020) 4712.','10.3390/s20174712'],
+['[7] Farah, E. and Shahrour, I., Leakage Detection Using Smart Water System: Combination of Water Balance and Automated Minimum Night Flow, Water Resources Management, 31(15) (2017) 4821–4833.','10.1007/s11269-017-1780-9'],
+['[8] Bullecer, B. A. S., Jabao, C. J. S., and Yahya, A., Remote Water Quality Monitoring System using Solar-Powered and Long-Range Communication, Mindanao Journal of Science and Technology, 23(2) (2025) 286–310.','10.61310/mjst.v23i2.2501'],
+['[9] Priadi, A. R., Safitri, R. A., Pratama, T. B., and Latifa, U., Comparison of accuracy and precision of distance readings on HC-SR04, JSN-SR04T, and A02YYUW ultrasonic sensors, TESLA: Jurnal Teknik Elektro, 27(1) (2025) 19–29.','10.24912/tesla.v27i1.33372'],
+['[10] Susila, M. T. A., Firdaus, I. N., Chuzairi, M. F., and Rahmawati, D., Flood Early Warning System Prototype Based on Ultrasonic Sensor and Internet of Things, Jurnal Rekayasa Elektrika, 19(3) (2023).','10.17529/jre.v19i3.33147'],
+['[11] Farica, J., Murtianta, B., and Sabatino, D., Implementasi Sensor Ultrasonic pada Sistem Pengontrol Volume Air dan Pembaca Debit Air Berbasis IoT, Jurnal Elektro, 19(1) (2026) 23–32.','10.25170/jurnalelektro.v19i1.7206'],
+['[12] Karadirek, İ. E., An experimental analysis on accuracy of customer water meters under various flow rates and water pressures, Journal of Water Supply: Research and Technology-AQUA, 69(1) (2020) 18–27.','10.2166/aqua.2019.031'],
+['[13] Anzum, R., Habaebi, M. H., Islam, M. R., Hakim, G. P. N., Khandaker, M. U., Osman, H., Alamri, S., and AbdElrahim, E., A Multiwall Path-Loss Prediction Model Using 433 MHz LoRa-WAN Frequency to Characterize Foliage’s Influence in a Malaysian Palm Oil Plantation Environment, Sensors, 22(14) (2022) 5397.','10.3390/s22145397'],
+['[14] Espressif Systems, ESP32-C3 Series Datasheet, Espressif Systems, Shanghai (accessed 4 November 2026).',null,'https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf'],
+['[15] Lazuardi, F. and Zulhelman, Implementasi Sistem IoT Berbasis LoRa dan ARIMA untuk Optimasi Distribusi Air Bersih, Elektrika, 17(2) (2025).','10.26623/elektrika.v17i2.12654'],
+['[16] Rezkika, S. I., et al., Multi-LoRa-Based Automatic Drinking Water Transmission System, Journal of Applied Informatics and Computing, 10(3) (2026) 2520–2533.','10.30871/jaic.v10i3.12862'],
+['[17] Cominola, A., Preiss, L., Thyer, M., Maier, H. R., Prevos, P., Stewart, R. A., and Castelletti, A., The determinants of household water consumption: A review and assessment framework for research and practice, npj Clean Water, 6 (2023) 11.','10.1038/s41545-022-00208-8'],
+['[18] Del Giudice, G., Di Cristo, C., and Padulano, R., Spatial Aggregation Effect on Water Demand Peak Factor, Water, 12(7) (2020) 2019.','10.3390/w12072019'],
+['[19] Lee, S. S., Lee, H.-H., and Lee, Y.-J., Prediction of Minimum Night Flow for Enhancing Leakage Detection Capabilities in Water Distribution Networks, Applied Sciences, 12(13) (2022) 6467.','10.3390/app12136467'],
+['[20] Hasbiah, A. W., Rusmaya, D., and Apriani, D., Sanitasi Berbasis Masyarakat di Pesantren Putri Al-Ittihad, Kabupaten Cianjur, Journal of Community Based Environmental Engineering and Management, 3(1) (2019) 1–8.','10.23969/jcbeem.v3i1.1495']
+]};

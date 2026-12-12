@@ -1,0 +1,6 @@
+.inhead{display:flex;gap:26px;align-items:center}.ilogo{width:140px;height:140px;flex:none;filter:drop-shadow(0 0 30px color-mix(in srgb,var(--acc) 40%,transparent))}
+@media(max-width:640px){.inhead{flex-direction:column;align-items:flex-start}.ilogo{width:100px;height:100px}}
+.src{color:var(--mut);font-size:.82rem;margin:10px 0 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:12px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:2px}
+.fact span{font-size:.8rem;color:var(--mut)}.fact b{font:800 1.8rem var(--fl);color:var(--pri)}.fact em{font-style:normal;color:var(--acc);font-size:.8rem}
