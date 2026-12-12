@@ -1,24 +1,24 @@
-/* Halaman Testimoni: pengunjung mengirim kesan; tampil setelah disetujui admin di Supabase (tabel ecowater_testimoni). */
+/* Halaman Testimoni: pengunjung mengirim kesan; langsung tampil (status otomatis "disetujui" di Supabase) (tabel ecowater_testimoni). */
 (function(){
 var TX={
- id:{title:'Kata pengunjung',lead:'Bagikan pendapat Anda tentang penelitian Eco Water ini. Testimoni akan tampil setelah diperiksa tim kami.',
+ id:{title:'Kata pengunjung',lead:'Bagikan pendapat Anda tentang penelitian Eco Water ini. Testimoni Anda langsung tampil setelah dikirim.',
   form:'Tulis testimoni',name:'Nama',role:'Peran atau asal (opsional)',rolePh:'mis. Guru fisika, Santri kelas 5',
   msg:'Pesan',msgPh:'Apa yang menarik atau bermanfaat dari penelitian ini?',send:'Kirim testimoni',sending:'Mengirim…',
-  ok:'Terima kasih! Testimoni Anda sudah diterima dan akan tampil setelah disetujui.',
+  ok:'Terima kasih! Testimoni Anda sudah terkirim dan langsung tampil.',
   bad:'Nama minimal 2 huruf dan pesan 10–600 huruf.',fail:'Gagal mengirim: ',
   list:'Testimoni pengunjung',empty:'Belum ada testimoni yang ditampilkan. Jadilah yang pertama!',
   loading:'Memuat testimoni…',loadFail:'Testimoni belum bisa dimuat. Coba muat ulang halaman.',note:'Nama dan pesan akan tampil untuk umum. Jangan menulis data pribadi.'},
- en:{title:'What visitors say',lead:'Share your thoughts on the Eco Water research. Testimonials appear after our team reviews them.',
+ en:{title:'What visitors say',lead:'Share your thoughts on the Eco Water research. Your testimonial appears right after you send it.',
   form:'Write a testimonial',name:'Name',role:'Role or origin (optional)',rolePh:'e.g. Physics teacher, Grade 5 student',
   msg:'Message',msgPh:'What did you find interesting or useful in this research?',send:'Send testimonial',sending:'Sending…',
-  ok:'Thank you! Your testimonial was received and will appear once approved.',
+  ok:'Thank you! Your testimonial was sent and is shown right away.',
   bad:'Name needs at least 2 letters and the message 10–600 characters.',fail:'Could not send: ',
   list:'Visitor testimonials',empty:'No testimonials shown yet. Be the first!',
   loading:'Loading testimonials…',loadFail:'Testimonials could not be loaded. Try reloading the page.',note:'Your name and message will be public. Do not include personal data.'},
- ar:{title:'ماذا يقول الزوار',lead:'شارِك رأيك في بحث Eco Water. تظهر الشهادات بعد مراجعة فريقنا لها.',
+ ar:{title:'ماذا يقول الزوار',lead:'شارِك رأيك في بحث Eco Water. تظهر شهادتك مباشرة بعد إرسالها.',
   form:'اكتب شهادة',name:'الاسم',role:'الصفة أو البلد (اختياري)',rolePh:'مثلاً: مدرس فيزياء، طالب في الصف الخامس',
   msg:'الرسالة',msgPh:'ما الذي وجدته مثيراً أو مفيداً في هذا البحث؟',send:'إرسال الشهادة',sending:'جارٍ الإرسال…',
-  ok:'شكراً لك! وصلت شهادتك وستظهر بعد الموافقة عليها.',
+  ok:'شكراً لك! وصلت شهادتك وهي تظهر الآن مباشرة.',
   bad:'يجب أن يتكون الاسم من حرفين على الأقل والرسالة من 10 إلى 600 حرف.',fail:'تعذّر الإرسال: ',
   list:'شهادات الزوار',empty:'لا توجد شهادات معروضة بعد. كن الأول!',
   loading:'جارٍ تحميل الشهادات…',loadFail:'تعذّر تحميل الشهادات. أعد تحميل الصفحة.',note:'سيظهر اسمك ورسالتك للجميع. لا تكتب بيانات شخصية.'}
@@ -58,7 +58,7 @@ window.PageTestimoni={
    var nama=f.querySelector('#tNama').value.trim(),peran=f.querySelector('#tPeran').value.trim(),pesan=f.querySelector('#tPesan').value.trim();
    if(nama.length<2||pesan.length<10||pesan.length>600){out(t('bad'),true);return}
    var b=f.querySelector('#tSend');st.busy=true;b.disabled=true;b.textContent=t('sending');
-   try{await Backend.insert(TABLE,{nama:nama,peran:peran||null,pesan:pesan,bahasa:I18N.lang});f.reset();out(t('ok'))}
+   try{await Backend.insert(TABLE,{nama:nama,peran:peran||null,pesan:pesan,bahasa:I18N.lang});f.reset();out(t('ok'));load()}
    catch(err){out(t('fail')+(err.message||err),true)}
    st.busy=false;b.disabled=false;b.textContent=t('send');
   };
