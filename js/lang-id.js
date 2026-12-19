@@ -6,7 +6,7 @@ foot:'Eco Water · KMI Pondok Modern Tazakka · 2026 · Isi diambil dari artikel
 h_badge:'Artikel penelitian · 2026',h_sum:'Sebuah node bertenaga surya di tengah hutan membaca level dan aliran keluar reservoir, mengirim datanya lewat LoRa ke kampus, dan memberi tahu petugas air kapan pompa diesel harus dinyalakan.',
 h_cta1:'Baca artikel',h_cta2:'Buka dashboard',h_keys:'Angka kunci dari artikel',
 k_mape:'MAPE sensor level',k_pdr:'Paket LoRa diterima (30 hari)',k_cons:'Rata-rata konsumsi harian (m³/hari)',k_fri:'Konsumsi hari Jumat (m³/hari)',k_vol:'Volume efektif reservoir (m³)',k_dist:'Jarak node–kampus (m)',k_auto:'Hari tanpa matahari (desain)',k_mnf:'Aliran malam minimum (L/menit)',
-h_go:'Jelajahi',h_go_a:'Isi lengkap, tabel, persamaan, dan referensi dalam tiga bahasa.',h_go_t:'Enam santri penyusun artikel.',h_go_i:'Pondok Modern Tazakka dan reservoir yang diteliti.',h_go_g:'Semua gambar dari artikel.',h_go_d:'Grafik dan kalkulator dari angka hasil artikel.',h_go_s:'Kesan dan pendapat pengunjung tentang penelitian ini.',
+h_go:'Jelajahi',h_go_a:'Isi lengkap, tabel, persamaan, dan referensi dalam tiga bahasa.',h_go_t:'Enam santri penyusun artikel.',h_go_i:'Pondok Modern Tazakka dan reservoir yang diteliti.',h_go_g:'Semua gambar dari artikel.',h_go_d:'Dashboard reservoir: volume, konsumsi air, dan status sensor.',h_go_s:'Kesan dan pendapat pengunjung tentang penelitian ini.',
 tab_abs:'Abstrak',tab_c1:'Bab 1',tab_c2:'Bab 2',tab_c3:'Bab 3',tab_c4:'Bab 4',tab_c5:'Bab 5',tab_ref:'Referensi',tab_pdf:'Penampil PDF',toc:'Di halaman ini',
 dl:'Unduh PDF asli',dl_fail:'Unduhan tidak tersedia di sini. PDF dibuka di tab baru.',kw:'Kata kunci',
 pg:'Halaman',zoom:'Zoom',prev:'Sebelumnya',next:'Berikutnya',pause:'Jeda',play:'Putar',

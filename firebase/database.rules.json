@@ -1,0 +1,31 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    "deviceAccounts": {
+      ".read": false,
+      ".write": false
+    },
+
+    "ecowater": {
+      ".read": true,
+      ".write": "auth != null && root.child('deviceAccounts').child(auth.uid).val() === true",
+
+      "live": {
+        ".validate": "newData.hasChildren(['ts', 'distance_cm', 'volume_m3'])",
+        "ts": { ".validate": "newData.isNumber()" },
+        "distance_cm": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1000" },
+        "volume_m3": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 500" },
+        "battery_v": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 6" }
+      },
+
+      "readings": {
+        ".indexOn": ["ts"],
+        "$id": {
+          ".validate": "newData.hasChildren(['ts', 'distance_cm'])"
+        }
+      }
+    }
+  }
+}

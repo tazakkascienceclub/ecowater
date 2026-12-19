@@ -1,0 +1,598 @@
+{
+  "ecowater": {
+    "meta": {
+      "site": "Pondok Modern Tazakka",
+      "period": "2026-10-01/2026-10-30",
+      "note": "Contoh data dari makalah EcoWater. Ganti dengan data sensor asli."
+    },
+    "live": {
+      "ts": 1797299700000,
+      "seq": 8640,
+      "distance_cm": 101.8,
+      "level_cm": 208.2,
+      "volume_m3": 112.4,
+      "volume_pct": 70.3,
+      "outflow_lpm": 21,
+      "inflow_lpm": 117.4,
+      "cum_today_m3": 38.6,
+      "battery_v": 3.92,
+      "rssi_dbm": -111
+    },
+    "data": {
+      "kpi": {
+        "mean_daily": {
+          "order": 1,
+          "label": "Rata-rata konsumsi harian",
+          "value": 120.5,
+          "dp": 1,
+          "unit": "m³/hari",
+          "note": "SD 26,9 m³ · 1–30 Okt 2026",
+          "tone": "blue"
+        },
+        "regular_day": {
+          "order": 2,
+          "label": "Hari biasa (Sab–Kam)",
+          "value": 108.7,
+          "dp": 1,
+          "unit": "m³/hari",
+          "note": "72 L per orang per hari",
+          "tone": "blue"
+        },
+        "friday": {
+          "order": 3,
+          "label": "Hari Jumat",
+          "value": 179.6,
+          "dp": 1,
+          "unit": "m³/hari",
+          "note": "120 L per orang per hari",
+          "tone": "orange"
+        },
+        "inflow": {
+          "order": 4,
+          "label": "Debit mata air",
+          "value": 117.4,
+          "dp": 1,
+          "unit": "L/min",
+          "note": "Rata-rata · rentang 84,7–136,7 L/min",
+          "tone": "teal"
+        },
+        "min_volume": {
+          "order": 5,
+          "label": "Volume terendah",
+          "value": 68.0,
+          "dp": 1,
+          "unit": "m³",
+          "note": "Jumat 23 Okt, 17:25 · 42,5% volume efektif",
+          "tone": "amber"
+        },
+        "pdr": {
+          "order": 6,
+          "label": "Paket LoRa sampai",
+          "value": 95.0,
+          "dp": 1,
+          "unit": "%",
+          "note": "8.208 dari 8.640 paket · 30 hari",
+          "tone": "teal"
+        },
+        "mnf": {
+          "order": 7,
+          "label": "Aliran malam (MNF)",
+          "value": 16.0,
+          "dp": 1,
+          "unit": "L/min",
+          "note": "Pukul 00:00–03:00 · tanpa indikasi bocor",
+          "tone": "blue"
+        }
+      },
+      "reservoir": {
+        "usable": {
+          "order": 1,
+          "label": "Volume efektif maksimum",
+          "value": 160,
+          "dp": 0,
+          "unit": "m³"
+        },
+        "nominal": {
+          "order": 2,
+          "label": "Kapasitas nominal",
+          "value": 192,
+          "dp": 0,
+          "unit": "m³"
+        },
+        "area_design": {
+          "order": 3,
+          "label": "Luas permukaan (desain)",
+          "value": 64,
+          "dp": 0,
+          "unit": "m²"
+        },
+        "area_eff": {
+          "order": 4,
+          "label": "Luas efektif (hasil kalibrasi)",
+          "value": 63.06,
+          "dp": 2,
+          "unit": "m²"
+        },
+        "reserve": {
+          "order": 5,
+          "label": "Cadangan darurat",
+          "value": 30,
+          "dp": 0,
+          "unit": "m³"
+        },
+        "warn": {
+          "order": 6,
+          "label": "Ambang WARNING (50%)",
+          "value": 80,
+          "dp": 0,
+          "unit": "m³"
+        },
+        "crit": {
+          "order": 7,
+          "label": "Ambang CRITICAL (25%)",
+          "value": 40,
+          "dp": 0,
+          "unit": "m³"
+        },
+        "distance": {
+          "order": 8,
+          "label": "Jarak reservoir ke kampus",
+          "value": 250,
+          "dp": 0,
+          "unit": "m"
+        },
+        "head": {
+          "order": 9,
+          "label": "Beda tinggi (aliran gravitasi)",
+          "value": 15,
+          "dp": 0,
+          "unit": "m"
+        },
+        "people": {
+          "order": 10,
+          "label": "Penghuni pondok",
+          "value": 1500,
+          "dp": 0,
+          "unit": "orang"
+        },
+        "pump": {
+          "order": 11,
+          "label": "Pompa diesel cadangan",
+          "value": 500,
+          "dp": 0,
+          "unit": "L/min"
+        },
+        "fill": {
+          "order": 12,
+          "label": "Waktu isi dari kosong",
+          "value": 5.3,
+          "dp": 1,
+          "unit": "jam"
+        },
+        "meter_spec": {
+          "order": 13,
+          "label": "Akurasi meter (spesifikasi)",
+          "value": 2,
+          "dp": 0,
+          "unit": "%"
+        },
+        "plan_low": {
+          "order": 14,
+          "label": "Acuan pesantren (bawah)",
+          "value": 95,
+          "dp": 0,
+          "unit": "L/orang/hari"
+        },
+        "plan_high": {
+          "order": 15,
+          "label": "Acuan pesantren (atas)",
+          "value": 120,
+          "dp": 0,
+          "unit": "L/orang/hari"
+        }
+      },
+      "energy": {
+        "load": {
+          "order": 1,
+          "label": "Beban desain (dengan margin 2×)",
+          "value": 3.7,
+          "dp": 1,
+          "unit": "Wh/hari",
+          "note": "Interval lapor 5 menit"
+        },
+        "solar": {
+          "order": 2,
+          "label": "Panen panel surya",
+          "value": 10.8,
+          "dp": 1,
+          "unit": "Wh/hari",
+          "note": "6 Wp · 3 jam matahari puncak · efisiensi 60%"
+        },
+        "storage": {
+          "order": 3,
+          "label": "Kapasitas baterai",
+          "value": 18.5,
+          "dp": 1,
+          "unit": "Wh",
+          "note": "2 sel 18650 paralel"
+        },
+        "autonomy": {
+          "order": 4,
+          "label": "Otonomi tanpa matahari",
+          "value": 5,
+          "dp": 0,
+          "unit": "hari",
+          "note": "Secara teori (±4 hari pada DoD 80%)"
+        }
+      },
+      "link": {
+        "sent": {
+          "order": 1,
+          "label": "Paket terkirim",
+          "value": 8640,
+          "dp": 0,
+          "unit": "paket"
+        },
+        "received": {
+          "order": 2,
+          "label": "Paket diterima",
+          "value": 8208,
+          "dp": 0,
+          "unit": "paket"
+        },
+        "pdr": {
+          "order": 3,
+          "label": "Packet delivery ratio",
+          "value": 95.0,
+          "dp": 1,
+          "unit": "%"
+        },
+        "rssi_mean": {
+          "order": 4,
+          "label": "RSSI rata-rata",
+          "value": -111.5,
+          "dp": 1,
+          "unit": "dBm"
+        },
+        "rssi_min": {
+          "order": 5,
+          "label": "RSSI terendah",
+          "value": -119,
+          "dp": 0,
+          "unit": "dBm"
+        },
+        "batt_min": {
+          "order": 6,
+          "label": "Tegangan baterai terendah",
+          "value": 3.56,
+          "dp": 2,
+          "unit": "V"
+        },
+        "batt_max": {
+          "order": 7,
+          "label": "Tegangan baterai tertinggi",
+          "value": 4.13,
+          "dp": 2,
+          "unit": "V"
+        },
+        "batt_fault": {
+          "order": 8,
+          "label": "Batas NODE FAULT",
+          "value": 3.4,
+          "dp": 1,
+          "unit": "V"
+        }
+      },
+      "mnf": {
+        "baseline": {
+          "order": 1,
+          "label": "Rerata dasar",
+          "value": 16.0,
+          "dp": 1,
+          "unit": "L/min"
+        },
+        "sd": {
+          "order": 2,
+          "label": "Simpangan baku (σ)",
+          "value": 0.7,
+          "dp": 1,
+          "unit": "L/min"
+        },
+        "peak": {
+          "order": 3,
+          "label": "MNF tertinggi teramati",
+          "value": 17.2,
+          "dp": 1,
+          "unit": "L/min"
+        },
+        "threshold": {
+          "order": 4,
+          "label": "Ambang kebocoran (rerata + 3σ)",
+          "value": 18.1,
+          "dp": 1,
+          "unit": "L/min"
+        }
+      },
+      "blocks": {
+        "B1": {
+          "order": 1,
+          "block": "B1",
+          "time": "03:30–07:00",
+          "activity": "Bangun, wudhu, mandi, subuh, cuci, sarapan",
+          "hours": 3.5,
+          "mean_m3": 47.7,
+          "sd_m3": 1.0,
+          "share_pct": 43.8,
+          "p95_m3": 49.2,
+          "dp": 1
+        },
+        "B2": {
+          "order": 2,
+          "block": "B2",
+          "time": "07:00–11:30",
+          "activity": "Kelas dan kebersihan",
+          "hours": 4.5,
+          "mean_m3": 16.3,
+          "sd_m3": 0.6,
+          "share_pct": 15.0,
+          "p95_m3": 17.3,
+          "dp": 1
+        },
+        "B3": {
+          "order": 3,
+          "block": "B3",
+          "time": "11:30–15:00",
+          "activity": "Zuhur, makan siang, kelas",
+          "hours": 3.5,
+          "mean_m3": 10.9,
+          "sd_m3": 0.4,
+          "share_pct": 10.0,
+          "p95_m3": 11.5,
+          "dp": 1
+        },
+        "B4": {
+          "order": 4,
+          "block": "B4",
+          "time": "15:00–17:30",
+          "activity": "Ashar, mandi, cuci",
+          "hours": 2.5,
+          "mean_m3": 18.9,
+          "sd_m3": 0.7,
+          "share_pct": 17.4,
+          "p95_m3": 19.8,
+          "dp": 1
+        },
+        "B5": {
+          "order": 5,
+          "block": "B5",
+          "time": "17:30–19:30",
+          "activity": "Maghrib, Isya, makan malam",
+          "hours": 2.0,
+          "mean_m3": 4.7,
+          "sd_m3": 0.3,
+          "share_pct": 4.3,
+          "p95_m3": 5.1,
+          "dp": 1
+        },
+        "B6": {
+          "order": 6,
+          "block": "B6",
+          "time": "19:30–21:30",
+          "activity": "Belajar malam",
+          "hours": 2.0,
+          "mean_m3": 3.5,
+          "sd_m3": 0.2,
+          "share_pct": 3.2,
+          "p95_m3": 3.9,
+          "dp": 1
+        },
+        "B7": {
+          "order": 7,
+          "block": "B7",
+          "time": "21:30–03:30",
+          "activity": "Istirahat (jendela aliran malam 00:00–03:00)",
+          "hours": 6.0,
+          "mean_m3": 6.9,
+          "sd_m3": 0.4,
+          "share_pct": 6.3,
+          "p95_m3": 7.7,
+          "dp": 1
+        }
+      },
+      "friday": {
+        "daily": {
+          "order": 1,
+          "label": "Total harian",
+          "unit": "m³",
+          "regular": 108.7,
+          "friday": 179.6,
+          "dp": 1
+        },
+        "b1_b3": {
+          "order": 2,
+          "label": "Pagi–siang (B1–B3)",
+          "unit": "m³",
+          "regular": 74.9,
+          "friday": 140.0,
+          "dp": 1
+        },
+        "per_person": {
+          "order": 3,
+          "label": "Per orang",
+          "unit": "L/hari",
+          "regular": 72,
+          "friday": 120,
+          "dp": 0
+        }
+      },
+      "level_accuracy": {
+        "1": {
+          "order": 1,
+          "no": 1,
+          "manual_cm": 50.0,
+          "sensor_cm": 50.8,
+          "diff_cm": 0.8,
+          "error_pct": 1.6,
+          "dp": 1,
+          "dp_error_pct": 2
+        },
+        "2": {
+          "order": 2,
+          "no": 2,
+          "manual_cm": 100.0,
+          "sensor_cm": 98.7,
+          "diff_cm": 1.3,
+          "error_pct": 1.3,
+          "dp": 1,
+          "dp_error_pct": 2
+        },
+        "3": {
+          "order": 3,
+          "no": 3,
+          "manual_cm": 150.0,
+          "sensor_cm": 151.2,
+          "diff_cm": 1.2,
+          "error_pct": 0.8,
+          "dp": 1,
+          "dp_error_pct": 2
+        },
+        "4": {
+          "order": 4,
+          "no": 4,
+          "manual_cm": 200.0,
+          "sensor_cm": 202.1,
+          "diff_cm": 2.1,
+          "error_pct": 1.05,
+          "dp": 1,
+          "dp_error_pct": 2
+        },
+        "5": {
+          "order": 5,
+          "no": 5,
+          "manual_cm": 250.0,
+          "sensor_cm": 248.5,
+          "diff_cm": 1.5,
+          "error_pct": 0.6,
+          "dp": 1,
+          "dp_error_pct": 2
+        }
+      },
+      "meter_accuracy": {
+        "low": {
+          "order": 1,
+          "condition": "Rendah",
+          "flow_lpm": 50,
+          "vref_l": 1000,
+          "vmeter_l": 972,
+          "error_pct": -2.8,
+          "dp": 0,
+          "dp_error_pct": 1
+        },
+        "mid": {
+          "order": 2,
+          "condition": "Sedang",
+          "flow_lpm": 200,
+          "vref_l": 1000,
+          "vmeter_l": 988,
+          "error_pct": -1.2,
+          "dp": 0,
+          "dp_error_pct": 1
+        },
+        "high": {
+          "order": 3,
+          "condition": "Tinggi",
+          "flow_lpm": 500,
+          "vref_l": 1000,
+          "vmeter_l": 1010,
+          "error_pct": 1.0,
+          "dp": 0,
+          "dp_error_pct": 1
+        }
+      },
+      "energy_budget": {
+        "active": {
+          "order": 1,
+          "condition": "Aktif (kirim data)",
+          "current_ma": 200,
+          "hours": 0.16,
+          "mah": 32.0,
+          "dp": 0,
+          "dp_hours": 2,
+          "dp_mah": 1
+        },
+        "sleep": {
+          "order": 2,
+          "condition": "Tidur ringan (papan + sensor + converter)",
+          "current_ma": 14,
+          "hours": 23.84,
+          "mah": 333.8,
+          "dp": 0,
+          "dp_hours": 2,
+          "dp_mah": 1
+        }
+      },
+      "alerts": {
+        "normal": {
+          "order": 1,
+          "status": "NORMAL",
+          "condition": "V ≥ 50% dan Te ≥ 6 jam",
+          "action": "Tidak ada tindakan"
+        },
+        "warning": {
+          "order": 2,
+          "status": "WARNING",
+          "condition": "25% ≤ V < 50% (40–80 m³), atau 2 jam ≤ Te < 6 jam, atau ada defisit di blok berikutnya",
+          "action": "Siapkan pompa diesel",
+          "count": 3
+        },
+        "critical": {
+          "order": 3,
+          "status": "CRITICAL",
+          "condition": "V < 25% (< 40 m³) atau Te < 2 jam",
+          "action": "Nyalakan pompa diesel",
+          "count": 0
+        },
+        "suspected_leak": {
+          "order": 4,
+          "status": "SUSPECTED LEAK",
+          "condition": "MNF > rerata dasar + 3σ selama 3 malam",
+          "action": "Periksa pipa dan keran",
+          "count": 0
+        },
+        "node_fault": {
+          "order": 5,
+          "status": "NODE FAULT",
+          "condition": "Tidak ada paket > 15 menit atau baterai < 3.4 V",
+          "action": "Periksa node di lokasi",
+          "count": 1
+        }
+      },
+      "events": {
+        "2026-10-17_node_fault": {
+          "order": 1,
+          "date": "2026-10-17",
+          "status": "NODE FAULT",
+          "detail": "Tidak ada paket selama 20 menit (11:50–12:10); baterai tidak pernah di bawah batas"
+        },
+        "2026-10-23_warning": {
+          "order": 2,
+          "date": "2026-10-23",
+          "status": "WARNING",
+          "detail": "Pemakaian Jumat menekan volume di bawah 50% (terendah 68.0 m³ pukul 17:25)"
+        },
+        "2026-10-24_warning": {
+          "order": 3,
+          "date": "2026-10-24",
+          "status": "WARNING",
+          "detail": "Volume turun di bawah 50% setelah pemakaian Jumat"
+        },
+        "2026-10-30_warning": {
+          "order": 4,
+          "date": "2026-10-30",
+          "status": "WARNING",
+          "detail": "Volume turun di bawah 50% setelah pemakaian Jumat"
+        }
+      }
+    }
+  }
+}

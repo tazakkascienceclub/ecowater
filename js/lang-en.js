@@ -7,7 +7,7 @@ foot:'Eco Water · KMI Pondok Modern Tazakka · 2026 · Content taken from the t
 h_badge:'Research article · 2026',h_sum:'A solar-powered node in the forest reads reservoir level and outflow, sends the data over LoRa to the campus, and tells the water staff when to start the diesel pump.',
 h_cta1:'Read the article',h_cta2:'Open dashboard',h_keys:'Key figures from the article',
 k_mape:'Level sensor MAPE',k_pdr:'LoRa packets received (30 days)',k_cons:'Mean daily consumption (m³/day)',k_fri:'Friday consumption (m³/day)',k_vol:'Usable reservoir volume (m³)',k_dist:'Node–campus distance (m)',k_auto:'Days without sun (design)',k_mnf:'Minimum night flow (L/min)',
-h_go:'Explore',h_go_a:'Full text, tables, equations and references in three languages.',h_go_t:'The six students who compiled the article.',h_go_i:'Pondok Modern Tazakka and the reservoir studied.',h_go_g:'All figures from the article.',h_go_d:'Charts and calculators built from the article’s numbers.',h_go_s:'What visitors think of this research.',
+h_go:'Explore',h_go_a:'Full text, tables, equations and references in three languages.',h_go_t:'The six students who compiled the article.',h_go_i:'Pondok Modern Tazakka and the reservoir studied.',h_go_g:'All figures from the article.',h_go_d:'Reservoir dashboard: volume, water consumption and sensor status.',h_go_s:'What visitors think of this research.',
 /* article ui */
 tab_abs:'Abstract',tab_c1:'Ch. 1',tab_c2:'Ch. 2',tab_c3:'Ch. 3',tab_c4:'Ch. 4',tab_c5:'Ch. 5',tab_ref:'References',tab_pdf:'PDF viewer',toc:'On this page',
 dl:'Download original PDF',dl_fail:'Download is not available here. The PDF opened in a new tab instead.',kw:'Keywords',
