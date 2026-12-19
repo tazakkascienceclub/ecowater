@@ -2,6 +2,26 @@
    Teks yang belum terdaftar tetap tampil dalam bahasa Indonesia. Tambahkan entri baru di objek D. */
 window.EW_I18N = (function () {
   var D = {
+ "Kondisi reservoir saat ini": [
+  "Current reservoir condition",
+  "حالة الخزان الحالية"
+ ],
+ "Isi reservoir": [
+  "Reservoir fill",
+  "امتلاء الخزان"
+ ],
+ "Belum terbaca": [
+  "Not read yet",
+  "لم تُقرأ بعد"
+ ],
+ "Menunggu sensor level": [
+  "Waiting for the level sensor",
+  "بانتظار مستشعر المستوى"
+ ],
+ "Sinyal (RSSI)": [
+  "Signal (RSSI)",
+  "الإشارة (RSSI)"
+ ],
  "Pondok Modern Tazakka · Reservoir mata air": [
   "Pondok Modern Tazakka · Spring-fed reservoir",
   "Pondok Modern Tazakka · خزان مياه النبع"
