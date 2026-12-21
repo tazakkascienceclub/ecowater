@@ -2,7 +2,7 @@ I18N.reg('en',{
 nav_home:'Home',nav_article:'Article',nav_team:'Research Team',nav_inst:'Institution',nav_gallery:'Gallery',nav_dash:'Dashboard',nav_testi:'Testimonials',
 art_title:'EcoWater: An ESP32- and LoRa-Based System for Monitoring Reservoir Volume and Estimating Water Consumption',
 compiled:'Compiled by',kmi:'KMI Pondok Modern Tazakka',year:'2026',
-foot:'Eco Water · KMI Pondok Modern Tazakka · 2026 · Content taken from the team’s article.',
+foot:'RIVORA · EcoWater · KMI Pondok Modern Tazakka · 2026 · Content taken from the team’s article.',
 /* home */
 h_badge:'Research article · 2026',h_sum:'A solar-powered node in the forest reads reservoir level and outflow, sends the data over LoRa to the campus, and tells the water staff when to start the diesel pump.',
 h_cta1:'Read the article',h_cta2:'Open dashboard',h_keys:'Key figures from the article',

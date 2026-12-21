@@ -7,7 +7,7 @@ function step(d){var v=vis(),k=v.indexOf(lb);if(k<0)return;show(v[(k+d+v.length)
 window.PageGallery={
  render:function(el){
   this.destroy();host=el;
-  el.innerHTML='<div class="page gal"><div class="wrap"><div class="rv"><div class="eyebrow">Eco Water</div><h2 class="pt">'+T('gal_t')+'</h2><p class="lead">'+T('gal_sub')+'</p></div><div class="filt rv">'+[['all','cat_all'],['sys','cat_sys'],['res','cat_res'],['inst','cat_inst']].map(function(c){return '<button data-c="'+c[0]+'" class="'+(c[0]===cat?'on':'')+'">'+T(c[1])+'</button>'}).join('')+'</div><div class="gg" id="gg"></div></div>'+
+  el.innerHTML='<div class="page gal"><div class="wrap"><div class="rv"><div class="eyebrow">RIVORA</div><h2 class="pt">'+T('gal_t')+'</h2><p class="lead">'+T('gal_sub')+'</p></div><div class="filt rv">'+[['all','cat_all'],['sys','cat_sys'],['res','cat_res'],['inst','cat_inst']].map(function(c){return '<button data-c="'+c[0]+'" class="'+(c[0]===cat?'on':'')+'">'+T(c[1])+'</button>'}).join('')+'</div><div class="gg" id="gg"></div></div>'+
   '<div class="lb" hidden role="dialog" aria-modal="true"><button class="lbx ib" aria-label="'+A('close')+'">✕</button><button class="lbp ib" aria-label="'+A('prev')+'">‹</button><figure><img alt=""><figcaption class="cap"></figcaption></figure><button class="lbn ib" aria-label="'+A('next')+'">›</button></div></div>';
   var self=this;
   function grid(){el.querySelector('#gg').innerHTML=vis().map(function(i){return '<button class="gi" data-i="'+i+'"><span class="gim"><img loading="lazy" src="'+G[i][1]+'" alt="'+A(G[i][0])+'"></span><span class="gc">'+T(G[i][0])+'</span></button>'}).join('');el.querySelectorAll('.gi').forEach(function(b){b.onclick=function(){show(+b.dataset.i)}})}

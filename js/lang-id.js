@@ -2,7 +2,7 @@ I18N.reg('id',{
 nav_home:'Beranda',nav_article:'Artikel',nav_team:'Tim Peneliti',nav_inst:'Institusi',nav_gallery:'Galeri',nav_dash:'Dashboard',nav_testi:'Testimoni',
 art_title:'EcoWater: Sistem Berbasis ESP32 dan LoRa untuk Memantau Volume Reservoir dan Mengestimasi Konsumsi Air',
 compiled:'Disusun oleh',kmi:'KMI Pondok Modern Tazakka',year:'2026',
-foot:'Eco Water · KMI Pondok Modern Tazakka · 2026 · Isi diambil dari artikel tim.',
+foot:'RIVORA · EcoWater · KMI Pondok Modern Tazakka · 2026 · Isi diambil dari artikel tim.',
 h_badge:'Artikel penelitian · 2026',h_sum:'Sebuah node bertenaga surya di tengah hutan membaca level dan aliran keluar reservoir, mengirim datanya lewat LoRa ke kampus, dan memberi tahu petugas air kapan pompa diesel harus dinyalakan.',
 h_cta1:'Baca artikel',h_cta2:'Buka dashboard',h_keys:'Angka kunci dari artikel',
 k_mape:'MAPE sensor level',k_pdr:'Paket LoRa diterima (30 hari)',k_cons:'Rata-rata konsumsi harian (m³/hari)',k_fri:'Konsumsi hari Jumat (m³/hari)',k_vol:'Volume efektif reservoir (m³)',k_dist:'Jarak node–kampus (m)',k_auto:'Hari tanpa matahari (desain)',k_mnf:'Aliran malam minimum (L/menit)',
