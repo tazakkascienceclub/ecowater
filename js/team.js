@@ -2,19 +2,19 @@
 /* Order and bios from the team (PERKENALAN PERSONAL, English version). Videos: assets/team/<key>.mp4 = 720x2560, colour on top, alpha mask below. */
 function P(k,o){o.video='assets/team/'+k+'.mp4';o.poster='assets/team/'+k+'.webp';o.thumb='assets/team/'+k+'-thumb.webp';return o}
 var M=[
- ['Muhammad Afuza','Attaqi','#facc15',P('afuza',{bio:'My name is Muhammad Afuza Attaqi. You can call me Afuza. I am from class 4C. I come from Bandar, Batang. I was born on August 17th, 2011.',ig:'aafuzaa'})],
- ['Tafaul','Marwa','#7fe0a8',P('tafaul',{bio:'My name is Tafaul Marwa. You can call me Tafaul. I am from class 4C. I come from Batang. I was born in Batang, on September 29th, 2010.'})],
- ['Muhammad Faizul','Akbar','#f472b6',P('faizul',{bio:'My name is Muhammad Faizul Akbar. You can call me Faizul. I am from class 4C. I come from Bandar, Batang. I was born in Bogor, on June 14th, 2011.',ig:'Dazbar'})],
- ['Muhamad Zuhril','Anam','#ff8a3d',P('anam',{bio:'My name is Muhamad Zuhril Anam. You can call me Zuhril. I am from class 4B. I come from Tegal Regency. I was born in Tegal, on February 1st, 2011.',ig:'muzan_01'})],
- ['Fayyad Muhammad','Azka','#a78bfa',P('fayyad',{bio:'My name is Fayyad Muhammad Azka. You can call me Azka. I am from class 3 Intensive B, or 11B. I come from Samarinda, East Kalimantan. I was born on March 20th, 2010.',ig:'mhmmdazka_20'})],
- ['Muhammad Iqbal Al','Baihaqi','#4cc3ff',P('iqbal',{bio:'My name is Muhammad Iqbal Al Baihaqi. You can call me Iqbal. I am from class 4C. I come from Demak. I was born in Demak, on March 1st, 2011.',ig:'iqbalalbaihaqi'})]
+ ['Muhammad Afuza','Attaqi','#3ddc6a',P('afuza',{bio:'My name is Muhammad Afuza Attaqi. You can call me Afuza. I am from class 4C. I come from Bandar, Batang. I was born on August 17th, 2011.',ig:'aafuzaa'})],
+ ['Tafaul','Marwa','#63e9f4',P('tafaul',{bio:'My name is Tafaul Marwa. You can call me Tafaul. I am from class 4C. I come from Batang. I was born in Batang, on September 29th, 2010.'})],
+ ['Muhammad Faizul','Akbar','#a06bff',P('faizul',{bio:'My name is Muhammad Faizul Akbar. You can call me Faizul. I am from class 4C. I come from Bandar, Batang. I was born in Bogor, on June 14th, 2011.',ig:'Dazbar'})],
+ ['Muhamad Zuhril','Anam','#3d9bff',P('anam',{bio:'My name is Muhamad Zuhril Anam. You can call me Zuhril. I am from class 4B. I come from Tegal Regency. I was born in Tegal, on February 1st, 2011.',ig:'muzan_01'})],
+ ['Fayyad Muhammad','Azka','#d36bff',P('fayyad',{bio:'My name is Fayyad Muhammad Azka. You can call me Azka. I am from class 3 Intensive B, or 11B. I come from Samarinda, East Kalimantan. I was born on March 20th, 2010.',ig:'mhmmdazka_20'})],
+ ['Muhammad Iqbal Al','Baihaqi','#1dca9c',P('iqbal',{bio:'My name is Muhammad Iqbal Al Baihaqi. You can call me Iqbal. I am from class 4C. I come from Demak. I was born in Demak, on March 1st, 2011.',ig:'iqbalalbaihaqi'})]
 ];
 var DUR=6000,dur=6000,cur=0,paused=false,t0=0,el=null,raf=0,cv,cx,parts=[],W=0,H=0,keyH=null,elapsed=0,last=0,vid=null;
 function accent(){return M[cur][2]}
 function rgba(h,a){var n=parseInt(h.slice(1),16);return 'rgba('+(n>>16)+','+((n>>8)&255)+','+(n&255)+','+a+')'}
 function size(){var r=cv.parentNode.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);parts=[];for(var i=0;i<60;i++)parts.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.5,v:Math.random()*.4+.1,p:Math.random()*6})}
 function draw(ts){
-  var ac=accent(),g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#030c1c');g.addColorStop(1,'#0a2347');cx.fillStyle=g;cx.fillRect(0,0,W,H);
+  var ac=accent(),g=cx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#050833');g.addColorStop(1,'#0b1d78');cx.fillStyle=g;cx.fillRect(0,0,W,H);
   var rtl=document.documentElement.dir==='rtl',sw=Math.sin(ts/1800)*.05;
   [[.28,1],[.72,-1]].forEach(function(b,i){var x=(rtl?1-b[0]:b[0])*W,gr=cx.createLinearGradient(x,0,W/2,H*.85);gr.addColorStop(0,rgba(ac,.38));gr.addColorStop(1,rgba(ac,0));cx.fillStyle=gr;cx.beginPath();cx.moveTo(x-8,0);cx.lineTo(x+8,0);cx.lineTo(W/2+W*(.2+sw*(i?-1:1)),H*.9);cx.lineTo(W/2-W*(.2-sw*(i?-1:1)),H*.9);cx.closePath();cx.fill()});
   var hy=H*.72;cx.strokeStyle=rgba(ac,.35);cx.lineWidth=1;
