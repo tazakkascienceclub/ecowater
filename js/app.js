@@ -13,7 +13,7 @@ function chrome(){
   document.getElementById('menu').innerHTML=NAV.map(function(n){return '<a href="#'+n[0]+'" data-r="'+n[0]+'" class="'+(n[0]===cur?'on':'')+'">'+T(n[1])+'</a>'}).join('');
   document.querySelectorAll('#langs button').forEach(function(b){b.classList.toggle('on',b.dataset.l===I18N.lang)});
   document.getElementById('foot').textContent=I18N.raw('foot');
-  document.title='Eco Water · '+I18N.raw(NAV.filter(function(n){return n[0]===cur})[0][1]);
+  document.title='RIVORA · '+I18N.raw(NAV.filter(function(n){return n[0]===cur})[0][1]);
   var tb=document.getElementById('themeBtn');tb.textContent=document.documentElement.dataset.theme==='dark'?'☾':'☀';
 }
 function show(scroll){

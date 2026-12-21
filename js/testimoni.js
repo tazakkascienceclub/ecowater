@@ -44,7 +44,7 @@ function out(msg,bad){var o=host.querySelector('#tOut');o.textContent=msg;o.clas
 window.PageTestimoni={
  render:function(el){
   host=el;
-  el.innerHTML='<div class="page testi"><div class="wrap"><div class="rv"><div class="eyebrow">Eco Water</div><h2 class="pt">'+t('title')+'</h2><p class="lead">'+t('lead')+'</p></div>'+
+  el.innerHTML='<div class="page testi"><div class="wrap"><div class="rv"><div class="eyebrow">RIVORA</div><h2 class="pt">'+t('title')+'</h2><p class="lead">'+t('lead')+'</p></div>'+
   '<div class="ts-grid"><form class="card ts-form rv" id="tForm" novalidate><h3>'+t('form')+'</h3>'+
   '<label>'+t('name')+'<input id="tNama" maxlength="60" autocomplete="name" required></label>'+
   '<label>'+t('role')+'<input id="tPeran" maxlength="60" placeholder="'+esc(t('rolePh'))+'"></label>'+

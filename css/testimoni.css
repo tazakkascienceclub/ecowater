@@ -12,6 +12,6 @@
 .ts-list{display:grid;gap:16px}
 .ts-card .ts-h{display:flex;gap:12px;align-items:center;margin-bottom:10px}
 .ts-card .ts-h small{display:block;color:var(--mut);font-size:.8rem}
-.ts-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--pri);color:#04152b;font:700 1.05rem var(--fl);flex:none}
+.ts-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--pri);color:#fff;font:700 1.05rem var(--fl);flex:none}
 .ts-card blockquote{margin:0;white-space:pre-line;overflow-wrap:anywhere}
 .tmut{color:var(--mut)}
